@@ -6,6 +6,7 @@ deadlines and progress in one place, without paying for heavy tools.
 
 **Author:** Divyansh Diwakar — MBA (HBTU Kanpur) + Data Science & ML
 **GitHub:** [@divyansh-dev8](https://github.com/divyansh-dev8)
+**Live Demo:** https://divyansh-dev8-project-manager-platform-app-igzgdw.streamlit.app/
 
 ## ✨ Features
 
