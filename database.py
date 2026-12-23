@@ -14,7 +14,9 @@ PRIORITIES = ["Low", "Medium", "High", "Critical"]
 
 
 def get_connection(db_path=None):
-    conn = sqlite3.connect(db_path or DB_PATH)
+    # check_same_thread=False: Streamlit serves sessions from different
+    # threads but shares this cached connection.
+    conn = sqlite3.connect(db_path or DB_PATH, check_same_thread=False)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA foreign_keys = ON")
     return conn
